@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Barra decorativa lateral -->
+    <View
+        android:id="@+id/decorBar"
+        android:layout_width="4dp"
+        android:layout_height="0dp"
+        android:background="#D4AF37"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tvNombreProductoItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Nombre del Producto"
+        android:textColor="#7A1A1A"
+        android:textSize="18sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.02"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/decorBar"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvCategoriaItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="6dp"
+        android:text="Categoría"
+        android:textColor="#666666"
+        android:textSize="13sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.01"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/decorBar"
+        app:layout_constraintTop_toBottomOf="@id/tvNombreProductoItem" />
+
+    <TextView
+        android:id="@+id/tvUnidadMedida"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:text="Unidad de Medida"
+        android:textColor="#666666"
+        android:textSize="13sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.01"
+        app:layout_constraintEnd_toStartOf="@id/tvPrecioItem"
+        app:layout_constraintStart_toEndOf="@id/decorBar"
+        app:layout_constraintTop_toBottomOf="@id/tvCategoriaItem" />
+
+    <!-- Línea divisoria sutil -->
+    <View
+        android:id="@+id/dividerLine"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="10dp"
+        android:background="#E8E8E0"
+        app:layout_constraintStart_toEndOf="@id/decorBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvUnidadMedida" />
+
+    <TextView
+        android:id="@+id/tvPrecioItem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="8dp"
+        android:text="Bs. 0.00"
+        android:textColor="#D4AF37"
+        android:textSize="17sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.03"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dividerLine" />
+
+    <!-- Etiqueta de precio -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Precio"
+        android:textColor="#999999"
+        android:textSize="10sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.05"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvPrecioItem"
+        app:layout_constraintBottom_toTopOf="@id/tvPrecioItem" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
